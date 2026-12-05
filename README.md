@@ -16,7 +16,7 @@ I'm a software engineer with deep interests in **Artificial Intelligence**, **De
 
 | 🔹 **Currently** | 🛠 **Expertise** | 📬 **Reach** |
 |---|---|---|
-| Learning Data Science Algorithms | Bash, AI, DL, NLP, C, Computer Vision, Network Security | [work.utkuacar@gmail.com](mailto:work.utkuacar@gmail.com) |
+| Creating mobile and desktop apps | Bash, AI, DL, NLP, C, Computer Vision, Network Security | [work.utkuacar@gmail.com](mailto:work.utkuacar@gmail.com) |
 | Building Projects | C++, Python, Java, C#, Docker, Git, Linux, MATLAB, OpenCV | [LinkedIn](https://linkedin.com/in/utkuacar) |
 
 ---
