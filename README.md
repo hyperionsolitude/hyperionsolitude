@@ -4,7 +4,7 @@
 
 **Software Engineer | AI / Computer Vision / Systems**
 
-Izmir, Türkiye
+Türkiye
 
 [LinkedIn](https://linkedin.com/in/utkuacar) · [Email](mailto:work.utkuacar@gmail.com)
 
