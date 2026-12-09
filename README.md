@@ -12,9 +12,10 @@ Türkiye
 
 ## About
 
-Software engineer with experience in production software development and a strong interest in building practical systems at the intersection of AI, computer vision, and low-level programming.
+Software engineer with Android/Google TV and AOSP platform experience, formerly a Senior Software Specialist at Vestel. Experienced in platform bring-up, feature implementation, and CI/CD automation across multi-repo codebases. Strong in Java, Kotlin, C/C++, Python, and Bash, with hands-on Linux and build/test orchestration. Additional exposure to computer vision, AI/ML, networking, and security.
 
-- Former Senior Software Specialist at Vestel
+Open to software engineering roles focused on platform reliability, developer productivity, and high-quality releases.
+
 - M.Sc. in Computer Science (ABD), Ozyegin University
 - B.Sc. in Electronics & Telecommunication Engineering, Izmir Institute of Technology
 
