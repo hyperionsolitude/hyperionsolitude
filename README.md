@@ -10,7 +10,7 @@
 
 ---
 
-### <h3>🔍 About Me</h3>
+### 🔍 About Me
 
 I'm a software engineer with deep interests in **Artificial Intelligence**, **Deep Learning**, **NLP**, **Computer Vision**, and **Computer Network Security**. Currently, I'm expanding my skill set into **Data Science Algorithms** and building systems that bridge low-level C/C++ with modern ML pipelines.
 
@@ -24,10 +24,10 @@ I'm a software engineer with deep interests in **Artificial Intelligence**, **De
 <h3>📊 GitHub Stats</h3>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hyperionsolitude&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api?username=hyperionsolitude&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hyperionsolitude&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=hyperionsolitude&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
