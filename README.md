@@ -27,9 +27,11 @@ Software engineer with experience in production software development and a stron
 
 ## Technical Skills
 
-**Languages:** Python, C, C++, C#, Java  
-**AI / ML:** PyTorch, TensorFlow, OpenCV, MATLAB  
-**Platforms & Tools:** Linux, Bash, Git, Docker, Android, Arduino
+- **Languages:** Java, Kotlin, C, C++, C#, Python, Bash, MATLAB, Verilog HDL
+- **Android/AOSP:** Android TV, Google TV, AOSP, platform services, build systems, Gradle
+- **DevOps/CI:** CI/CD, build/test automation, shell/Python tooling, Docker, artifact management
+- **Tools/OS:** Git, SVN, JIRA, Ubuntu/Linux, Windows, Wireshark, Packet Tracer, GNS3, LTSpice, Quartus
+- **Domains:** Platform engineering, Computer Vision, AI/ML, Networking, Security, Blockchain
 
 ## GitHub Stats
 
