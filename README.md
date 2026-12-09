@@ -45,7 +45,7 @@ Open to software engineering roles focused on platform reliability, developer pr
 
 ## Documents
 
-- [Curriculum Vitae (EN, Feb 2026)](https://github.com/hyperionsolitude/CV/blob/main/Utku_Acar_CV_Feb_2026_EN.pdf)
+- [Curriculum Vitae (EN, Nov 2026)](https://github.com/hyperionsolitude/CV/blob/main/Utku_Acar_CV_Nov_2026_EN.pdf)
 - [Bachelor's Transcript](https://github.com/hyperionsolitude/CV/blob/main/Utku_Acar_Bachelor_Transcript.pdf)
 - [Master's Transcript](https://github.com/hyperionsolitude/CV/blob/main/Utku_Acar_Masters_Transcript.pdf)
 
