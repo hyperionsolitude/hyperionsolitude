@@ -1,27 +1,37 @@
 <div align="center">
 
-  <h1>👋 Hi, I'm Utku "Hyperion Solitude" Acar</h1>
+# Utku Acar
 
-  <h3>Software Engineer • Aspiring Data Scientist • Based in Türkiye</h3>
+**Software Engineer | AI / Computer Vision / Systems**
 
-  <p><i>Available to all opportunities — exploring the intersection of AI, computer vision, and systems-level programming.</i></p>
+Izmir, Türkiye
+
+[LinkedIn](https://linkedin.com/in/utkuacar) · [Email](mailto:work.utkuacar@gmail.com)
 
 </div>
 
----
+## About
 
-### 🔍 About Me
+Software engineer with experience in production software development and a strong interest in building practical systems at the intersection of AI, computer vision, and low-level programming.
 
-I'm a software engineer with deep interests in **Artificial Intelligence**, **Deep Learning**, **NLP**, **Computer Vision**, and **Computer Network Security**. Currently, I'm expanding my skill set into **Data Science Algorithms** and building systems that bridge low-level C/C++ with modern ML pipelines.
+- Former Senior Software Specialist at Vestel
+- M.Sc. in Computer Science (ABD), Ozyegin University
+- B.Sc. in Electronics & Telecommunication Engineering, Izmir Institute of Technology
 
-| 🔹 **Currently** | 🛠 **Expertise** | 📬 **Reach** |
-|---|---|---|
-| Creating mobile and desktop apps | Bash, AI, DL, NLP, C, Computer Vision, Network Security | [work.utkuacar@gmail.com](mailto:work.utkuacar@gmail.com) |
-| Building Projects | C++, Python, Java, C#, Docker, Git, Linux, MATLAB, OpenCV | [LinkedIn](https://linkedin.com/in/utkuacar) |
+## Focus Areas
 
----
+- Artificial Intelligence, Deep Learning, and NLP
+- Computer Vision and image-based applications
+- Systems programming and Linux-based tooling
+- Mobile and desktop application development
 
-<h3>📊 GitHub Stats</h3>
+## Technical Skills
+
+**Languages:** Python, C, C++, C#, Java  
+**AI / ML:** PyTorch, TensorFlow, OpenCV, MATLAB  
+**Platforms & Tools:** Linux, Bash, Git, Docker, Android, Arduino
+
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats-salesp07.vercel.app/api?username=hyperionsolitude&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
@@ -30,71 +40,21 @@ I'm a software engineer with deep interests in **Artificial Intelligence**, **De
   <img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=hyperionsolitude&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </p>
 
----
+## Documents
 
-<h3>📂 Documents</h3>
+- [Curriculum Vitae (EN, Feb 2026)](https://github.com/hyperionsolitude/CV/blob/main/Utku_Acar_CV_Feb_2026_EN.pdf)
+- [Bachelor's Transcript](https://github.com/hyperionsolitude/CV/blob/main/Utku_Acar_Bachelor_Transcript.pdf)
+- [Master's Transcript](https://github.com/hyperionsolitude/CV/blob/main/Utku_Acar_Masters_Transcript.pdf)
 
-| Document | Link |
-|---|---|
-| 📄 [Curriculum Vitae](https://github.com/hyperionsolitude/CV/blob/main/Utku_Acar_CV_Feb_2026_EN.pdf) | Updated Feb 2026 |
-| 🎓 [Bachelor's Transcript](https://github.com/hyperionsolitude/CV/blob/main/Utku_Acar_Bachelor_Transcript.pdf) | — |
-| 🎓 [Master's Transcript](https://github.com/hyperionsolitude/CV/blob/main/Utku_Acar_Masters_Transcript.pdf) | — |
+## Contact
 
----
-
-<h3>🛠 Languages & Tools</h3>
-
-<div align="left">
-
-**Languages**
-<p>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="30" height="30"/></a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="30" height="30"/></a>
-  <a href="https://isocpp.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="30" height="30"/></a>
-  <a href="https://learn.microsoft.com/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="30" height="30"/></a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="30" height="30"/></a>
-</p>
-
-**Mobile / Embedded**
-<p>
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="30" height="30"/></a>
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="30" height="30"/></a>
-</p>
-
-**ML / AI Frameworks**
-<p>
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="30" height="30"/></a>
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="30" height="30"/></a>
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="30" height="30"/></a>
-  <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="30" height="30"/></a>
-</p>
-
-**Tools & Platforms**
-<p>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="30" height="30"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="30" height="30"/></a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="30" height="30"/></a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="30" height="30"/></a>
-</p>
-
-</div>
-
----
-
-<h3>🔗 Connect</h3>
-
-<p align="center">
-  <a href="https://linkedin.com/in/utkuacar" target="_blank" rel="noopener noreferrer">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="35" width="35" />
-  </a>
-</p>
-
----
+- LinkedIn: [linkedin.com/in/utkuacar](https://linkedin.com/in/utkuacar)
+- Email: [work.utkuacar@gmail.com](mailto:work.utkuacar@gmail.com)
 
 <p align="center">
   <sub>
     <a href="https://github.com/hyperionsolitude/hyperionsolitude">
-      <img src="https://visitor-badge.laobi.icu/badge?style=for-the-badge&page_id=hyperionsolitude.hyperionsolitude&filename=README.md&label=👁%20Profile%20views" alt="Profile views">
+      <img src="https://visitor-badge.laobi.icu/badge?style=for-the-badge&page_id=hyperionsolitude.hyperionsolitude&filename=README.md&label=Profile%20views" alt="Profile views">
     </a>
   </sub>
 </p>
